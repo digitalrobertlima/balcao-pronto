@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cupom não fiscal 80 mm e 58 mm online: preencha e imprima grátis</title>
 <meta name="description" content="Faça cupom não fiscal para impressora térmica de 80 ou 58 mm direto no navegador. Soma os itens, calcula o troco e imprime o Pix no cupom. Grátis e sem cadastro.">
-<link rel="canonical" href="https://digitalrobertlima.github.io/claude/cupom/">
+<link rel="canonical" href="https://digitalrobertlima.github.io/balcao-pronto/cupom/">
 <meta name="referrer" content="no-referrer">
 <meta property="og:title" content="Cupom não fiscal 80 mm e 58 mm online: preencha e imprima grátis">
 <meta property="og:description" content="Faça cupom não fiscal para impressora térmica de 80 ou 58 mm direto no navegador. Soma os itens, calcula o troco e imprime o Pix no cupom. Grátis e sem cadastro.">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:image" content="https://digitalrobertlima.github.io/claude/assets/capa.png">
+<meta property="og:image" content="https://digitalrobertlima.github.io/balcao-pronto/assets/capa.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#14308f">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -67,7 +67,7 @@
 </main>
 <footer><div class="miolo">
 <p>O que você digita fica guardado só no seu navegador. O site não tem cadastro e não recebe os seus dados.</p>
-<p>O cupom daqui é um comprovante simples e não substitui a nota fiscal (NFC-e). Código aberto no <a href="https://github.com/digitalrobertlima/claude">GitHub</a>.</p>
+<p>O cupom daqui é um comprovante simples e não substitui a nota fiscal (NFC-e). Código aberto no <a href="https://github.com/digitalrobertlima/balcao-pronto">GitHub</a>.</p>
 </div></footer>
 <script src="../assets/qrcode.js"></script>
 <script src="../assets/nucleo.js"></script>
@@ -106,7 +106,7 @@
       itens: its, taxa, desconto, pagamento: $('pagamento').value, recebido: dinheiro ? BP.centavos($('recebido').value) : 0,
       pix: pixOk && $('comPix').checked && total > 0 ? BP.pix({ chave: BP.chavePix(pix.tipo, pix.chave).chave, nome: pix.nome, cidade: pix.cidade, centavos: total }) : '',
       obs: $('obs').value.trim(), rodape: $('rodape').value.trim(),
-      credito: 'Cupom grátis: digitalrobertlima.github.io/claude',
+      credito: 'Cupom grátis: digitalrobertlima.github.io/balcao-pronto',
     });
   }
   function mostrar() {
