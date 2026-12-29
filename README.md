@@ -4,6 +4,20 @@ Site: https://digitalrobertlima.github.io/balcao-pronto/
 
 Ferramentas grátis para pequeno comércio: cupom de 80 e 58 mm, QR Code Pix e cardápio com pedido no WhatsApp.
 
+## Telas
+
+Computador, tablet e celular.
+
+![Página inicial do Balcão Pronto](docs/telas/balcao.webp)
+
+### Perguntar a uma IA
+
+O botão **Perguntar a uma IA como funciona** mostra um texto de até 1.500 letras para colar em qualquer IA e tirar dúvidas. Fica no rodapé das páginas de quem vende (não na página de pedido do cliente) e não leva nada do que a pessoa digitou. O texto mora em `site/publico/assets/resumo-ia.js`. Os testes reprovam se o preço ou a abertura das vendas do kit mudar sem atualizar o texto.
+
+![Caixa com o texto para a IA, no computador, no tablet e no celular](docs/telas/balcao-ia.webp)
+
+## Por dentro
+
 - `site/publico/` é o site inteiro, em HTML, CSS e JavaScript puros. Não há etapa de build.
 - `site/publico/assets/nucleo.js` tem as regras de dinheiro, Pix, cardápio e cupom.
 - `site/publico/assets/venda.js` guarda o link de pagamento do kit. Com ele vazio, a página do kit diz que as vendas abrem em breve.
