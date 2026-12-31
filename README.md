@@ -10,6 +10,12 @@ Computador, tablet e celular.
 
 ![Página inicial do Balcão Pronto](docs/telas/balcao.webp)
 
+### Página de venda do kit
+
+Mostra a venda, o cupom com Pix e o fechamento do dia, e explica como o comprador recebe o arquivo. Telas de dezembro de 2026, com dados inventados. O botão de compra aparece quando `site/publico/assets/venda.js` tem o link de pagamento.
+
+![Página do kit no computador, no tablet e no celular](docs/telas/kit.webp)
+
 ### Perguntar a uma IA
 
 O botão **Perguntar a uma IA como funciona** mostra um texto de até 1.500 letras para colar em qualquer IA e tirar dúvidas. Fica no rodapé das páginas de quem vende (não na página de pedido do cliente) e não leva nada do que a pessoa digitou. O texto mora em `site/publico/assets/resumo-ia.js`. Os testes reprovam se o preço ou a abertura das vendas do kit mudar sem atualizar o texto.

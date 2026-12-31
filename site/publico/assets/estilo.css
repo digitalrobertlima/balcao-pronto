@@ -115,3 +115,4 @@ footer a { color: var(--amarelo); }
 #ia-texto { resize: none; font-size: 1rem; }
 #ia-aviso { font-weight: 700; }
 #ia-aviso:empty { display: none; }
+@media (max-width: 520px) { .compara td:not(:first-child), .compara th:not(:first-child) { width: 4.2em; padding-inline: 6px; } }
